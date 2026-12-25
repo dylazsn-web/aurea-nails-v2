@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Áurea nails · Salón de uñas en Lota</title>
+  <meta name="description" content="Salón de uñas en Lota Green: esmaltado, Kapping, Soft gel y Polygel, con francesa, ojo de gato y más. Atención 1 a 1. Agenda tu hora por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dylazsn-web.github.io/aurea-nails-v2/">
+  <meta property="og:title" content="Áurea nails · Salón de uñas en Lota">
+  <meta property="og:description" content="Salón de uñas en Lota Green: esmaltado, Kapping, Soft gel y Polygel, con francesa, ojo de gato y más. Atención 1 a 1. Agenda tu hora por WhatsApp.">
+  <meta property="og:image" content="https://dylazsn-web.github.io/aurea-nails/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_CL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0608">
+  <link rel="preload" href="/aurea-nails-v2/img/maos-520.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="icon" href="/aurea-nails-v2/marca.png" type="image/png">
+  <!-- primera pintura: el fondo ya en el color correcto y el hero en su lugar, con la niebla de la foto. La hoja del
+       sitio viene en <link> (retiene la pintura hasta llegar), nunca por el JS. Lo que entra por hito solo se esconde
+       con el JS funcionando (clase .js); si no carga en 4 s, el bloqueo cae y la página aparece entera.
+       ?tema= pele (por defecto), rosa, oliva, noite -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      d.classList.add('js');
+      var tema = q.get('tema');
+      if (tema && /^(rosa|oliva|noite)$/.test(tema)) d.dataset.tema = tema;
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__tonaViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>html{color:#f7e9f2;background:#0a0608}body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
+  <!-- las dos fuentes de la primera pantalla llegan junto con la hoja, para que la marca no parpadee en otra letra -->
+  <link rel="preload" href="/aurea-nails-v2/assets/cormorant-garamond-latin-300-normal-Cw-E_7L1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/aurea-nails-v2/assets/montserrat-latin-400-normal-BLhwKU8k.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/aurea-nails-v2/assets/index-B3Ypa19Z.js"></script>
+  <link rel="stylesheet" crossorigin href="/aurea-nails-v2/assets/index-BX-1Rc9e.css">
+</head>
+<body>
+  <a class="pular" href="#manifesto">Saltar al contenido</a>
+
+  <header class="topo" data-topo>
+  <div class="topo__barra">
+    <a class="topo__marca marca-letra" href="#inicio" aria-label="Áurea nails, inicio"><img class="topo__avatar" src="/aurea-nails-v2/img/perfil-96.webp" width="96" height="96" alt=""><img class="topo__logo" src="/aurea-nails-v2/img/logo-blanco-360.webp" width="360" height="194" alt=""></a>
+    <nav class="topo__menu so-desk" aria-label="Secciones">
+      <a class="topo__link" href="#tratamentos"><span>Servicios</span></a>
+      <a class="topo__link" href="#clinica"><span>Trabajos</span></a>
+      <a class="topo__link" href="#pele-madura"><span>El estudio</span></a>
+      <a class="topo__link" href="#duvidas"><span>Dudas</span></a>
+    </nav>
+    <a class="botao botao--p topo__cta" href="#agendar" data-agenda>
+      <span>Agendar <span class="so-desk">mi hora</span></span>
+      <span class="botao__seta" aria-hidden="true">
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+    <button class="topo__abre so-cel" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu so-cel" id="menu" hidden>
+  <nav class="menu__lista" aria-label="Secciones">
+    <a class="menu__link" href="#tratamentos">Servicios</a>
+    <a class="menu__link" href="#clinica">Trabajos</a>
+    <a class="menu__link" href="#pele-madura">El estudio</a>
+    <a class="menu__link" href="#duvidas">Dudas</a>
+    <a class="menu__link marca-letra" href="#agendar" data-agenda>agendar</a>
+  </nav>
+</div>
+
+
+  <main>
+    <section class="hero hero--aurea hero--gal" id="inicio" data-cena>
+  <div class="hero__painel">
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+    <!-- hero.js espera esta foto para abrir la escena; a la vista está la galería -->
+    <img class="hero__foto" src="/aurea-nails-v2/img/maos-520.webp" alt="" width="520" height="650" decoding="async">
+    <div class="hero__nevoa" aria-hidden="true"></div>
+
+    <div class="gal__cab">
+      <h1 class="hero__h1" data-hero="h1">Salón de uñas · Lota</h1>
+      <div class="hero__nome" aria-hidden="true"><span class="hero__metade"><span class="hero__letras hero__l1">Uñas que <em class="hero__l2">enamoran</em></span></span></div>
+      <p class="hero__p" data-hero="sobe">Elige el estilo que te gusta y agéndalo.</p>
+    </div>
+    <div class="gal__pills" role="group" aria-label="Tipos de trabajo" data-hero="sobe"><button type="button" class="gal__p" data-ir="gato">Ojo de gato</button><button type="button" class="gal__p" data-ir="francesa">Francesa y degradé</button><button type="button" class="gal__p" data-ir="diseno">Diseños</button><button type="button" class="gal__p" data-ir="color">Un color</button></div>
+
+    <!-- la galería: la foto del medio grande y las otras asomadas detrás; se arrastra, con flechas o con las categorías -->
+    <div class="gal" data-gal tabindex="0" role="group" aria-roledescription="carrusel" aria-label="Trabajos de Áurea">
+      <div class="gal__zona">
+        <figure class="gal__c" data-g="gato" data-nome="Azul con lunas" data-preco="Extra $3.000" data-extra-pre="Ojo de gato"><img src="/aurea-nails-v2/img/maos-520.webp" alt="Azul con lunas, trabajo de Áurea" draggable="false" decoding="async" fetchpriority="high"><img class="gal__b" src="/aurea-nails-v2/img/maos-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="gato" data-nome="Rosado magnético" data-preco="Extra $3.000" data-extra-pre="Ojo de gato"><img src="/aurea-nails-v2/img/ig-3-520.webp" alt="Rosado magnético, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" src="/aurea-nails-v2/img/ig-3-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="gato" data-nome="Plata y azul" data-preco="Extra $3.000" data-extra-pre="Ojo de gato"><img data-src="/img/macro-ombro-440.webp" alt="Plata y azul, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/macro-ombro-440-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="gato" data-nome="Morado tornasol" data-preco="Extra $3.000" data-extra-pre="Ojo de gato"><img data-src="/img/macro-rosto-720.webp" alt="Morado tornasol, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/macro-rosto-720-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="francesa" data-nome="Francesa stiletto" data-preco="+$2.000 al precio base" data-extra-pre="Francesa o degradé"><img data-src="/img/ig-6-520.webp" alt="Francesa stiletto, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/ig-6-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="francesa" data-nome="Francesa con animal print" data-preco="+$2.000 al precio base" data-extra-pre="Francesa o degradé"><img data-src="/img/area-corpo-440.webp" alt="Francesa con animal print, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/area-corpo-440-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="francesa" data-nome="Francesa negra" data-preco="+$2.000 al precio base" data-extra-pre="Francesa o degradé"><img data-src="/img/ig-2-520.webp" alt="Francesa negra, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/ig-2-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="francesa" data-nome="Francesa celeste" data-preco="+$2.000 al precio base" data-extra-pre="Francesa o degradé"><img data-src="/img/clinica-recepcao-720.webp" alt="Francesa celeste, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/clinica-recepcao-720-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="francesa" data-nome="Degradé con plata" data-preco="+$2.000 al precio base" data-extra-pre="Francesa o degradé"><img data-src="/img/clinica-cuidado-720.webp" alt="Degradé con plata, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/clinica-cuidado-720-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="diseno" data-nome="Animal print" data-preco="Diseño extra $1.000 por par" data-extra-pre="Diseño extra"><img data-src="/img/ig-5-520.webp" alt="Animal print, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/ig-5-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="diseno" data-nome="Lunares y flores" data-preco="Diseño extra $1.000 por par" data-extra-pre="Diseño extra"><img data-src="/img/area-cabelo-440.webp" alt="Lunares y flores, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/area-cabelo-440-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="diseno" data-nome="Remolinos turquesa" data-preco="Diseño extra $1.000 por par" data-extra-pre="Diseño extra"><img data-src="/img/ig-1-520.webp" alt="Remolinos turquesa, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/ig-1-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="diseno" data-nome="Hojas negras" data-preco="Diseño extra $1.000 por par" data-extra-pre="Diseño extra"><img data-src="/img/clinica-sala-520.webp" alt="Hojas negras, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/clinica-sala-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="diseno" data-nome="Aura dorada" data-preco="Diseño extra $1.000 por par" data-extra-pre="Diseño extra"><img data-src="/img/ig-4-520.webp" alt="Aura dorada, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/ig-4-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="color" data-nome="Verde menta" data-preco="Esmaltado $12.000" data-extra-pre="" data-servico="Esmaltado"><img data-src="/img/area-rosto-440.webp" alt="Verde menta, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/area-rosto-440-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="color" data-nome="Rojo clásico" data-preco="Esmaltado $12.000" data-extra-pre="" data-servico="Esmaltado"><img data-src="/img/clinica-detalhe-520.webp" alt="Rojo clásico, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" data-src="/img/clinica-detalhe-520-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+        <figure class="gal__c" data-g="color" data-nome="Rosa con brillo" data-preco="Esmaltado $12.000" data-extra-pre="" data-servico="Esmaltado"><img src="/aurea-nails-v2/img/macro-labios.webp" alt="Rosa con brillo, trabajo de Áurea" draggable="false" decoding="async"><img class="gal__b" src="/aurea-nails-v2/img/macro-labios-suave.webp" alt="" aria-hidden="true" draggable="false" decoding="async"><span class="gal__s"></span></figure>
+      </div>
+    </div>
+    <div class="gal__pie" data-hero="sobe">
+      <p class="gal__nome" aria-live="polite"><strong></strong><span></span></p>
+      <div class="gal__ctrl">
+        <button type="button" class="gal__f" data-paso="-1" aria-label="Trabajo anterior"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <a class="botao" href="#agendar" data-agenda data-gal-cta><span>Quiero este</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <button type="button" class="gal__f" data-paso="1" aria-label="Trabajo siguiente"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao manifesto" id="manifesto">
+  <div class="manifesto__fundo marca-letra" aria-hidden="true" data-desliza="-1"><span>tu pausa</span></div>
+  <div class="miolo">
+    <p class="manifesto__frase" data-palavras>
+      Tus manos, tu pausa. Subes cinco pisos
+      <span class="chip" data-chip><img src="/aurea-nails-v2/img/area-rosto-440.webp" alt="" width="440" height="587" loading="lazy" decoding="async"></span>
+      te recibo con agua de menta y limón
+      <span class="chip" data-chip><img src="/aurea-nails-v2/img/maos-520.webp" alt="" width="520" height="650" loading="lazy" decoding="async"></span>
+      y trabajo sin apuro, solo contigo, hasta que
+      <span class="chip" data-chip><img src="/aurea-nails-v2/img/macro-rosto-720.webp" alt="" width="720" height="480" loading="lazy" decoding="async"></span>
+      <span class="marca-letra manifesto__marca">el detalle brille.</span>
+    </p>
+    <ul class="manifesto__pe">
+      <li data-entra><strong>Atención 1 a 1</strong><span>Sin ruido y sin otras clientas. Solo tú en el estudio.</span></li>
+      <li data-entra><strong>Higiene grado médico</strong><span>Esterilización y materiales descartables en cada clienta.</span></li>
+      <li data-entra><strong>Bebida de cortesía</strong><span>Té, café o agua con menta y limón apenas llegas.</span></li>
+    </ul>
+  </div>
+</section>
+
+
+    <section class="secao bento" id="cuidado">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Uñas que <span class="marca-letra">duran.</span></h2>
+      <p class="corpo" data-entra>Materiales de calidad, una clienta a la vez y el tiempo que cada técnica necesita.</p>
+    </header>
+
+    <div class="bento__grade">
+      <!-- la tarjeta del protocolo: la foto de borde a borde y el texto viviendo en la niebla del pie -->
+      <article class="foto foto--pe bento__a">
+        <img src="/aurea-nails-v2/img/maos.webp" srcset="/aurea-nails-v2/img/maos-520.webp 520w, /aurea-nails-v2/img/maos.webp 900w" sizes="(max-width: 899px) 92vw, 400px" alt="Uñas almendra en azul Cat Eye con lunas y estrellas plateadas" width="900" height="1125" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/maos-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre cartao">
+          <span class="etiqueta">El favorito de la casa</span>
+          <div class="cartao__pe" data-vidro="18 170">
+            <h3 class="cartao__nome">Ojo de gato</h3>
+            <p class="cartao__desc">Un brillo magnético que se mueve con la luz. Se suma a cualquier servicio, en todas las uñas.</p>
+            <div class="cartao__linha">
+              <ul class="cartao__dados">
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6V8l2.2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>todas las uñas</li>
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8.6 8.4 2.7h4.9v4.9L7.4 13.5 2.5 8.6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="10.6" cy="5.4" r="0.9" fill="currentColor"/></svg>extra $3.000</li>
+              </ul>
+              <a class="botao botao--p cartao__botao" href="#agendar" data-agenda data-sumar="Ojo de gato">
+                <span>Agendar</span>
+                <span class="botao__seta" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__b" style="--foco: 30% 40%">
+        <img src="/aurea-nails-v2/img/macro-rosto.webp" srcset="/aurea-nails-v2/img/macro-rosto-720.webp 720w, /aurea-nails-v2/img/macro-rosto.webp 1280w" sizes="(max-width: 899px) 92vw, 500px" alt="Uñas stiletto en morado Cat Eye sobre un diamante de cristal" width="1280" height="853" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/macro-rosto-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra">
+          <p class="palavra__nome marca-letra">brillo</p>
+          <p class="palavra__txt" data-vidro="12 100">Ojo de gato y efecto aura: el color se mueve con la luz.</p>
+        </div>
+      </article>
+
+      <article class="bento__c nota" data-entra>
+        <p class="nota__num marca-letra">1 a 1</p>
+        <p class="nota__de">una clienta a la vez</p>
+        <p class="nota__frase">Un micro-estudio privado, con música suave y aromaterapia. Nada de esperar en una sala llena.</p>
+        <p class="nota__quem">Lota · depto. con vista al mar</p>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__d" style="--foco: 50% 62%">
+        <img src="/aurea-nails-v2/img/macro-labios.webp" alt="Uñas cuadradas en rosa con brillo, sobre piel blanca" width="800" height="800" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/macro-labios-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra palavra--p">
+          <p class="palavra__nome marca-letra">fuerza</p>
+          <p class="palavra__txt" data-vidro="12 100">Kapping: tu uña natural, nivelada y más resistente.</p>
+        </div>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__e" style="--foco: 50% 40%">
+        <img src="/aurea-nails-v2/img/macro-ombro.webp" srcset="/aurea-nails-v2/img/macro-ombro-440.webp 440w, /aurea-nails-v2/img/macro-ombro.webp 696w" sizes="(max-width: 899px) 46vw, 500px" alt="Uñas stiletto largas en azul y plata con efecto ojo de gato" width="696" height="870" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/macro-ombro-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra">
+          <p class="palavra__nome marca-letra">largo</p>
+          <p class="palavra__txt" data-vidro="12 100">Soft gel y Polygel: el largo y la forma que quieras.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao antes" id="antes">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Del antes al <span class="marca-letra">después.</span></h2>
+      <p class="corpo" data-entra>Desliza la línea para ver el cambio. De uñas naturales a un ojo de gato o una francesa en Soft gel.</p>
+    </header>
+    <div class="antes__grade">
+      <figure class="compara" data-compara data-entra>
+        <img class="compara__img" src="/aurea-nails-v2/img/antes-1.webp" srcset="/aurea-nails-v2/img/antes-1-520.webp 520w, /aurea-nails-v2/img/antes-1.webp 900w" sizes="(max-width: 899px) 90vw, 560px" width="900" height="1125" alt="Antes: uñas naturales cortas, sin esmalte" loading="lazy" decoding="async">
+        <div class="compara__depois"><img class="compara__img" src="/aurea-nails-v2/img/despues-1.webp" srcset="/aurea-nails-v2/img/despues-1-520.webp 520w, /aurea-nails-v2/img/despues-1.webp 900w" sizes="(max-width: 899px) 90vw, 560px" width="900" height="1125" alt="Después: uñas almendra en morado ojo de gato" loading="lazy" decoding="async"></div>
+        <span class="compara__rot compara__rot--a">Antes</span><span class="compara__rot compara__rot--d">Después</span>
+        <span class="compara__linha" aria-hidden="true"><span class="compara__tirador"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <input class="compara__range" type="range" min="0" max="100" value="50" aria-label="Deslizar entre antes y después: ojo de gato">
+        <figcaption><strong>Esmaltado + ojo de gato</strong><span>Imagen ilustrativa</span></figcaption>
+      </figure>
+      <figure class="compara" data-compara data-entra>
+        <img class="compara__img" src="/aurea-nails-v2/img/antes-2.webp" srcset="/aurea-nails-v2/img/antes-2-520.webp 520w, /aurea-nails-v2/img/antes-2.webp 900w" sizes="(max-width: 899px) 90vw, 560px" width="900" height="1125" alt="Antes: uñas naturales cortas y quebradizas" loading="lazy" decoding="async">
+        <div class="compara__depois"><img class="compara__img" src="/aurea-nails-v2/img/despues-2.webp" srcset="/aurea-nails-v2/img/despues-2-520.webp 520w, /aurea-nails-v2/img/despues-2.webp 900w" sizes="(max-width: 899px) 90vw, 560px" width="900" height="1125" alt="Después: soft gel almendra en francesa" loading="lazy" decoding="async"></div>
+        <span class="compara__rot compara__rot--a">Antes</span><span class="compara__rot compara__rot--d">Después</span>
+        <span class="compara__linha" aria-hidden="true"><span class="compara__tirador"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <input class="compara__range" type="range" min="0" max="100" value="50" aria-label="Deslizar entre antes y después: soft gel en francesa">
+        <figcaption><strong>Soft gel en francesa</strong><span>Imagen ilustrativa</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao tratamentos" id="tratamentos">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>¿Qué quieres para <span class="marca-letra">tus manos?</span></h2>
+      <p class="corpo" data-entra>Toca un servicio para agendar: eliges el día y la hora, y te confirmo por WhatsApp.</p>
+    </header>
+
+    <div class="trat">
+      <div class="trat__cards" role="tablist" aria-label="Tipos de servicio">
+        <button class="trat__card foto is-ativo" type="button" role="tab" id="aba-rosto" aria-selected="true" aria-controls="painel-rosto" tabindex="0" style="--foco: 42% 30%">
+          <img src="/aurea-nails-v2/img/area-rosto.webp" srcset="/aurea-nails-v2/img/area-rosto-440.webp 440w, /aurea-nails-v2/img/area-rosto.webp 800w" sizes="(max-width: 899px) 60vw, 330px" alt="Uñas cortas en verde menta junto a un diamante de cristal" width="800" height="1067" loading="lazy" decoding="async">
+          <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/area-rosto-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">esmalte</span>
+            <span class="trat__conta">desde $12.000</span>
+            <span class="trat__desc so-desk"><span>Color de larga duración sobre tu uña natural, con un brillo que no se descascara.</span><strong>Te lo recomiendo:</strong> Para uñas naturales sanas, cortas o medianas, si quieres color y brillo sin alargarlas.</span>
+          </span>
+        </button>
+        <button class="trat__card foto" type="button" role="tab" id="aba-corpo" aria-selected="false" aria-controls="painel-corpo" tabindex="-1" style="--foco: 50% 40%">
+          <img src="/aurea-nails-v2/img/area-corpo.webp" srcset="/aurea-nails-v2/img/area-corpo-440.webp 440w, /aurea-nails-v2/img/area-corpo.webp 800w" sizes="(max-width: 899px) 60vw, 330px" alt="Uñas almendra largas con francesita blanca y una uña de animal print" width="800" height="1067" loading="lazy" decoding="async">
+          <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/area-corpo-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">gel</span>
+            <span class="trat__conta">desde $18.000</span>
+            <span class="trat__desc so-desk"><span>Kapping nivela y refuerza tu uña natural. Soft gel y Polygel son extensiones: el Soft gel es más liviano y el Polygel, más firme.</span><strong>Te lo recomiendo:</strong> Kapping si tus uñas se quiebran y quieres dejarlas crecer. Soft gel o Polygel si las tienes cortas y quieres largo.</span>
+          </span>
+        </button>
+        <button class="trat__card foto" type="button" role="tab" id="aba-cabelo" aria-selected="false" aria-controls="painel-cabelo" tabindex="-1" style="--foco: 55% 35%">
+          <img src="/aurea-nails-v2/img/area-cabelo.webp" srcset="/aurea-nails-v2/img/area-cabelo-440.webp 440w, /aurea-nails-v2/img/area-cabelo.webp 800w" sizes="(max-width: 899px) 60vw, 330px" alt="Uñas con diseños de lunares, flores y rayas" width="800" height="1067" loading="lazy" decoding="async">
+          <span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/area-cabelo-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">diseño y extras</span>
+            <span class="trat__conta">acabados y extras</span>
+            <span class="trat__desc so-desk"><span>Francesa, degradé, ojo de gato, efecto aura, cromado, cristales o flores 3D: se suman a cualquier servicio.</span><strong>Te lo recomiendo:</strong> Si tienes un diseño en mente, mándame tu foto de referencia y te digo el valor.</span>
+          </span>
+        </button>
+      </div>
+      <div class="trat__lista" data-entra>
+        <div class="trat__paineis">
+        <div class="trat__painel is-ativo" role="tabpanel" id="painel-rosto" aria-labelledby="aba-rosto">
+          <p class="trat__intro so-cel"><span>Color de larga duración sobre tu uña natural, con un brillo que no se descascara.</span> <strong>Te lo recomiendo:</strong> Para uñas naturales sanas, cortas o medianas, si quieres color y brillo sin alargarlas.</p>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-agenda="Esmaltado">
+            <span class="trat__nome">Esmaltado</span>
+            <span class="trat__meta">Color sin diseño · 1 h 15 min</span>
+            <span class="trat__preco">$12.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Retiro de esmalte">
+            <span class="trat__nome">Retiro de esmalte</span>
+            <span class="trat__meta">Se suma al servicio</span>
+            <span class="trat__preco">+$2.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda="Solo retiro + limpieza">
+            <span class="trat__nome">Solo retiro + limpieza</span>
+            <span class="trat__meta">30 min</span>
+            <span class="trat__preco">$8.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-corpo" aria-labelledby="aba-corpo" inert>
+          <p class="trat__intro so-cel"><span>Kapping nivela y refuerza tu uña natural. Soft gel y Polygel son extensiones: el Soft gel es más liviano y el Polygel, más firme.</span> <strong>Te lo recomiendo:</strong> Kapping si tus uñas se quiebran y quieres dejarlas crecer. Soft gel o Polygel si las tienes cortas y quieres largo.</p>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-agenda="Kapping">
+            <span class="trat__nome">Kapping</span>
+            <span class="trat__meta">Refuerzo de uña natural · 1 h 30 min</span>
+            <span class="trat__preco">$18.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda="Soft gel">
+            <span class="trat__nome">Soft gel</span>
+            <span class="trat__meta">Extensiones livianas · 2 h</span>
+            <span class="trat__preco">$20.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda="Polygel">
+            <span class="trat__nome">Polygel</span>
+            <span class="trat__meta">Extensiones resistentes</span>
+            <span class="trat__preco">$23.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Retiro de soft gel">
+            <span class="trat__nome">Retiro de soft gel</span>
+            <span class="trat__meta">Se suma al servicio</span>
+            <span class="trat__preco">+$5.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-cabelo" aria-labelledby="aba-cabelo" inert>
+          <p class="trat__intro so-cel"><span>Francesa, degradé, ojo de gato, efecto aura, cromado, cristales o flores 3D: se suman a cualquier servicio.</span> <strong>Te lo recomiendo:</strong> Si tienes un diseño en mente, mándame tu foto de referencia y te digo el valor.</p>
+          <ul class="trat__itens">
+          <li class="trat__grupo">Acabados</li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Francesa o degradé">
+            <span class="trat__nome">Francesa o degradé</span>
+            <span class="trat__meta">Se suma al precio base</span>
+            <span class="trat__preco">+$2.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Diseño extra">
+            <span class="trat__nome">Diseño extra</span>
+            <span class="trat__meta">Por par de uñas</span>
+            <span class="trat__preco">$1.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Francesa con diseño encima">
+            <span class="trat__nome">Francesa con diseño encima</span>
+            <span class="trat__meta">En Soft gel o Polygel</span>
+            <span class="trat__preco">$4.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li class="trat__grupo">Extras</li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Ojo de gato">
+            <span class="trat__nome">Ojo de gato</span>
+            <span class="trat__meta">Todas las uñas</span>
+            <span class="trat__preco">$3.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Efecto aura">
+            <span class="trat__nome">Efecto aura</span>
+            <span class="trat__meta">Todas las uñas</span>
+            <span class="trat__preco">$3.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Cromado">
+            <span class="trat__nome">Cromado</span>
+            <span class="trat__meta">Por uña</span>
+            <span class="trat__preco">$1.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Corona de cristales">
+            <span class="trat__nome">Corona de cristales</span>
+            <span class="trat__meta">Por uña</span>
+            <span class="trat__preco">$1.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agenda data-sumar="Flor 3D">
+            <span class="trat__nome">Flor 3D</span>
+            <span class="trat__meta">Por par</span>
+            <span class="trat__preco">$2.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        </div>
+        <div class="trat__rodape">
+          <p class="pequeno">Los extras y acabados se suman al servicio base.</p>
+          <a class="botao botao--p" href="#agendar" data-agenda><span>Agendar mi hora</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao ritual" id="pele-madura">
+  <div class="ritual__brilho" aria-hidden="true"></div>
+  <span class="estrela ritual__e1" aria-hidden="true">✦</span>
+  <span class="estrela ritual__e2" aria-hidden="true">✦</span>
+  <div class="miolo">
+    <header class="ritual__cab">
+      <p class="ritual__num" aria-hidden="true" data-entra>5<span>piso</span></p>
+      <div>
+        <h2 class="titulo ritual__titulo" data-palavras>Cinco pisos entre la calle y <span class="marca-letra">tu calma.</span></h2>
+        <p class="corpo" data-entra>El estudio es un home studio privado en un 5º piso, y se sube por escalera. Te lo cuento desde ya, sin sorpresas: arriba empieza tu pausa.</p>
+      </div>
+    </header>
+    <ol class="ritual__passos">
+      <li data-entra><span class="ritual__n">01</span><h3>El ascenso</h3><p>Cinco pisos que te separan del ruido de la calle. Dejas el apuro abajo.</p></li>
+      <li data-entra><span class="ritual__n">02</span><h3>El recibimiento</h3><p>Toallita fría y agua helada con menta y limón. Respiras y te acomodas.</p></li>
+      <li data-entra><span class="ritual__n">03</span><h3>La pausa</h3><p>Aromaterapia y música suave mientras trabajo en tus manos, solo contigo.</p></li>
+    </ol>
+    <a class="botao ritual__botao" href="#agendar" data-agenda data-entra><span>Quiero mi hora</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  </div>
+</section>
+
+
+    <section class="secao clinica" id="clinica">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Hecho por <span class="marca-letra">mis manos.</span></h2>
+      <p class="corpo" data-entra>Trabajos reales del estudio. Más en Instagram, en @aurea._nails.</p>
+    </header>
+  </div>
+  <div class="clinica__janela" data-trilho>
+    <div class="clinica__trilho">
+        <figure class="clinica__item clinica__item--l">
+          <div class="foto"><img src="/aurea-nails-v2/img/clinica-recepcao.webp" srcset="/aurea-nails-v2/img/clinica-recepcao-720.webp 720w, /aurea-nails-v2/img/clinica-recepcao.webp 1280w" sizes="(max-width: 899px) 78vw, 620px" alt="Uñas cuadradas con francesita celeste y una flor pintada a mano" width="1280" height="853" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/clinica-recepcao-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Francesita celeste</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/clinica-sala.webp" srcset="/aurea-nails-v2/img/clinica-sala-520.webp 520w, /aurea-nails-v2/img/clinica-sala.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Uñas cuadradas blancas con hojas negras pintadas a mano" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/clinica-sala-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Blanco con hojas</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--l">
+          <div class="foto"><img src="/aurea-nails-v2/img/clinica-cuidado.webp" srcset="/aurea-nails-v2/img/clinica-cuidado-720.webp 720w, /aurea-nails-v2/img/clinica-cuidado.webp 1280w" sizes="(max-width: 899px) 78vw, 620px" alt="Uñas cortas en degradé rosa y blanco con líneas plateadas" width="1280" height="853" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/clinica-cuidado-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Degradé con líneas plata</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/clinica-detalhe.webp" srcset="/aurea-nails-v2/img/clinica-detalhe-520.webp 520w, /aurea-nails-v2/img/clinica-detalhe.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Uñas almendra en rojo con dos uñas en francesita" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/clinica-detalhe-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Rojo clásico</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/ig-1.webp" srcset="/aurea-nails-v2/img/ig-1-520.webp 520w, /aurea-nails-v2/img/ig-1.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Remolinos turquesa con brillo, trabajo de Áurea" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/ig-1-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Remolinos turquesa con brillo</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/ig-2.webp" srcset="/aurea-nails-v2/img/ig-2-520.webp 520w, /aurea-nails-v2/img/ig-2.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Francesa negra y blanca, trabajo de Áurea" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/ig-2-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Francesa negra y blanca</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/ig-3.webp" srcset="/aurea-nails-v2/img/ig-3-520.webp 520w, /aurea-nails-v2/img/ig-3.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Ojo de gato rosado, trabajo de Áurea" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/ig-3-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Ojo de gato rosado</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/ig-4.webp" srcset="/aurea-nails-v2/img/ig-4-520.webp 520w, /aurea-nails-v2/img/ig-4.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Aura dorada, trabajo de Áurea" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/ig-4-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Aura dorada</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/ig-5.webp" srcset="/aurea-nails-v2/img/ig-5-520.webp 520w, /aurea-nails-v2/img/ig-5.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Animal print con negro, trabajo de Áurea" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/ig-5-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Animal print con negro</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="/aurea-nails-v2/img/ig-6.webp" srcset="/aurea-nails-v2/img/ig-6-520.webp 520w, /aurea-nails-v2/img/ig-6.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Stiletto francesa, trabajo de Áurea" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="/aurea-nails-v2/img/ig-6-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Stiletto francesa</figcaption>
+        </figure>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao duvidas" id="duvidas">
+  <div class="miolo duvidas__miolo">
+    <header class="duvidas__cab">
+      <h2 class="titulo" data-palavras>Antes de tu <span class="marca-letra">hora.</span></h2>
+      <p class="corpo" data-entra>Lo que más me preguntan por WhatsApp. Si tu duda no está aquí, escríbeme.</p>
+      <a class="fio-link duvidas__link" href="#agendar" data-zap="¡Hola! Tengo una duda." data-entra>Preguntar por WhatsApp</a>
+    </header>
+    <div class="duvidas__lista">
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-0" id="perg-0"><span>¿Dónde queda el estudio?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-0" role="region" aria-labelledby="perg-0"><div><p>En Lota Green, Torre 5, por Calle Torre del Reloj, en Lota. Es un home studio en un 5º piso. Al final de la página tienes el mapa.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-1" id="perg-1"><span>¿Hay ascensor?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-1" role="region" aria-labelledby="perg-1"><div><p>No. El estudio está en un 5º piso y se sube por escalera. Te lo cuento desde ya para que no haya sorpresas: arriba te espera agua helada y un rato de calma.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-2" id="perg-2"><span>¿Puedo llevar un diseño que vi en internet?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-2" role="region" aria-labelledby="perg-2"><div><p>Sí. Mándame la foto de referencia por WhatsApp y te digo si lo puedo hacer, qué detalles lleva y cuánto cuesta.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-3" id="perg-3"><span>¿Cuánto dura cada servicio?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-3" role="region" aria-labelledby="perg-3"><div><p>El esmaltado toma cerca de 1 hora y 15 minutos, el Kapping 1 hora y media, el Soft gel unas 2 horas y el retiro con limpieza media hora.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-4" id="perg-4"><span>¿Atiendes sin hora?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-4" role="region" aria-labelledby="perg-4"><div><p>No. Atiendo de lunes a sábado, de 10:00 a 20:00, y solo con hora agendada por WhatsApp. Así nadie espera y tu tiempo es solo tuyo.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-5" id="perg-5"><span>¿Cómo cuidas la higiene?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-5" role="region" aria-labelledby="perg-5"><div><p>Esterilizo las herramientas y uso materiales descartables con cada clienta.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="agendar" id="agendar" data-fecho data-cena>
+  <!-- la mujer no vive en ninguna de las dos partes: queda encima de la división, la cabeza entre las mitades del
+       nombre y el cuerpo en el bloque de color -->
+  <div class="agendar__alto" aria-hidden="true">
+    <div class="agendar__nome"><img class="agendar__logo" src="/aurea-nails-v2/img/logo.webp" width="1600" height="862" alt="" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="agendar__bloco">
+    <img class="agendar__mulher" src="/aurea-nails-v2/img/entre.webp" alt="Manos con uñas almendra en morado Cat Eye" width="845" height="985" loading="lazy" decoding="async">
+    <div class="agendar__cartao">
+      <div class="agendar__chamada">
+        <h2 class="agendar__titulo" data-palavras>Tu pausa, <span class="marca-letra">a un mensaje.</span></h2>
+        <p class="corpo" data-entra>Elige el servicio, el día y la hora. Te llega todo armado a WhatsApp y yo te confirmo.</p>
+        <div class="agendar__acoes" data-entra>
+          <a class="botao" href="https://wa.me/56981274049" data-agenda><span>Agendar mi hora</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <span class="pequeno">Solo con hora, de lunes a sábado.</span>
+        </div>
+      </div>
+      <dl class="agendar__dados">
+        <div data-entra><dt>Dónde</dt><dd>Lota Green, Torre 5 · 5º piso<br>Calle Torre del Reloj, Lota<br><a class="fio-link" href="https://www.google.com/maps/search/?api=1&amp;query=-37.0931682,-73.1638028" target="_blank" rel="noopener">Cómo llegar</a></dd></div>
+        <div data-entra><dt>Horarios</dt><dd>Lunes a sábado<br>10:00 a 20:00</dd></div>
+        <div data-entra><dt>Contacto</dt><dd><a class="fio-link" href="https://wa.me/56981274049" data-zap="¡Hola!">+56 9 8127 4049</a><br><a class="fio-link" href="https://www.instagram.com/aurea._nails/" rel="noopener" target="_blank">@aurea._nails</a></dd></div>
+      </dl>
+    </div>
+
+
+    <div class="agendar__mapa" data-entra>
+      <iframe title="Mapa: Áurea nails en Lota Green, Torre 5, Calle Torre del Reloj, Lota" src="https://maps.google.com/maps?q=-37.0931682,-73.1638028&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a class="botao botao--p agendar__mapa-ir" href="https://www.google.com/maps/search/?api=1&amp;query=-37.0931682,-73.1638028" target="_blank" rel="noopener"><span>Abrir en Google Maps</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+
+    <footer class="rodape">
+      <a class="rodape__marca marca-letra" href="#inicio" aria-label="Áurea nails, volver al inicio"><img class="rodape__avatar" loading="lazy" src="/aurea-nails-v2/img/perfil-256.webp" width="256" height="256" alt=""><img class="rodape__logo" loading="lazy" src="/aurea-nails-v2/img/logo-400.webp" width="400" height="215" alt=""></a>
+      <nav class="rodape__menu" aria-label="Pie de página">
+        <a class="fio-link" href="#tratamentos">Servicios</a>
+        <a class="fio-link" href="#clinica">Trabajos</a>
+        <a class="fio-link" href="#pele-madura">El estudio</a>
+        <a class="fio-link" href="#duvidas">Dudas</a>
+        <a class="fio-link" href="https://www.instagram.com/aurea._nails/" rel="noopener" target="_blank">Instagram</a>
+      </nav>
+      <p class="rodape__legal pequeno">© 2026 Áurea Nails Studio · Lota, Chile.</p>
+    </footer>
+  </div>
+</section>
+
+  </main>
+
+  <button class="sonido" type="button" data-sonido aria-pressed="true" aria-label="Silenciar los sonidos">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" fill="currentColor"/><path class="sonido__on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="sonido__off" d="M16 9.5l5 5M21 9.5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+
+  <!-- La agenda: gaveta lateral (de abajo en el celular) en cuatro pasos (servicio, día, hora y nombre). No reserva nada
+     por sí sola: arma el mensaje y abre el WhatsApp del estudio, donde se confirma la hora. -->
+<div class="agenda" id="agenda" role="dialog" aria-modal="true" aria-labelledby="agenda-titulo" hidden>
+  <div class="agenda__veu" data-fecha></div>
+  <div class="agenda__gaveta" tabindex="-1">
+    <header class="agenda__cab">
+      <button class="agenda__volta" type="button" aria-label="Volver al paso anterior" data-volta>
+        <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M9 2 4 7l5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="agenda__progresso" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <button class="agenda__fecha" type="button" aria-label="Cerrar la agenda" data-fecha>
+        <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 2.5l9 9M11.5 2.5l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <p class="agenda__passo-n pequeno" aria-live="polite"><span data-n>Paso 1 de 4</span></p>
+    <h2 class="agenda__titulo" id="agenda-titulo"><span data-titulo>¿Qué te hago?</span></h2>
+
+    <p class="agenda__lleva" data-lleva hidden></p>
+
+    <div class="agenda__passos">
+      <!-- 1 · servicio -->
+      <section class="agenda__passo is-ativo" data-passo="1" data-titulo-passo="¿Qué te hago?">
+        <div class="agenda__opcoes" role="radiogroup" aria-label="Servicio">
+          <button type="button" class="agenda__servico" role="radio" aria-checked="false" data-valor="Esmaltado">
+            <span class="agenda__s-nome">Esmaltado</span><span class="agenda__s-meta">1 h 15 min · $12.000</span>
+          </button>
+          <button type="button" class="agenda__servico" role="radio" aria-checked="false" data-valor="Kapping">
+            <span class="agenda__s-nome">Kapping</span><span class="agenda__s-meta">1 h 30 min · $18.000</span>
+          </button>
+          <button type="button" class="agenda__servico" role="radio" aria-checked="false" data-valor="Soft gel">
+            <span class="agenda__s-nome">Soft gel</span><span class="agenda__s-meta">2 h · $20.000</span>
+          </button>
+          <button type="button" class="agenda__servico" role="radio" aria-checked="false" data-valor="Polygel">
+            <span class="agenda__s-nome">Polygel</span><span class="agenda__s-meta">duración a confirmar · $23.000</span>
+          </button>
+          <button type="button" class="agenda__servico" role="radio" aria-checked="false" data-valor="Solo retiro + limpieza">
+            <span class="agenda__s-nome">Solo retiro + limpieza</span><span class="agenda__s-meta">30 min · $8.000</span>
+          </button>
+          <button type="button" class="agenda__servico" role="radio" aria-checked="false" data-valor="Diseño a medida (te mando mi foto de referencia)">
+            <span class="agenda__s-nome">Diseño a medida</span><span class="agenda__s-meta">con tu foto de referencia · a cotizar</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2 · día (los próximos 14 días, sin domingos; lo arma agenda.js) -->
+      <section class="agenda__passo" data-passo="2" data-titulo-passo="¿Qué día te acomoda?">
+        <div class="agenda__dias" role="radiogroup" aria-label="Día" data-dias></div>
+      </section>
+
+      <!-- 3 · hora -->
+      <section class="agenda__passo" data-passo="3" data-titulo-passo="¿A qué hora?">
+        <p class="agenda__legenda pequeno" hidden><span class="is-livre">Libre</span><span class="is-ocupada">Ocupada</span></p>
+        <div class="agenda__horas" role="radiogroup" aria-label="Hora" data-horas></div>
+        <p class="agenda__aviso pequeno">Es la hora que prefieres: te confirmo por WhatsApp si está libre.</p>
+      </section>
+
+      <!-- 4 · nombre y envío -->
+      <section class="agenda__passo" data-passo="4" data-titulo-passo="¿Cómo te llamas?">
+        <div class="agenda__rola">
+        <label class="agenda__campo">
+          <span class="so-leitor">Tu nombre</span>
+          <input type="text" name="nome" autocomplete="given-name" placeholder="Tu nombre" maxlength="40" data-nome>
+        </label>
+        <dl class="agenda__resumo" data-resumo></dl>
+        <div class="agenda__extras" data-extras><p class="agenda__extras-t">¿Le sumas algo? (opcional)</p></div>
+        </div>
+        <div class="agenda__pie">
+          <div class="barra" data-barra>
+            <span class="barra__lleno" aria-hidden="true"></span>
+            <span class="barra__txt" aria-live="polite">Desliza para agendar</span>
+            <button class="barra__tira" type="button" data-tira aria-label="Enviar mi hora por WhatsApp">
+              <svg class="barra__flecha" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l6 6-6 6M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="barra__check" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>
+            </button>
+          </div>
+          <a class="barra__alt pequeno" href="https://wa.me/56981274049" target="_blank" rel="noopener" data-enviar hidden>¿No se abrió WhatsApp? Toca aquí</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
